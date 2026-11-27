@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="HandheldFriendly" content="true" />
+  <title>Plumber Pipe - Pipe Master Challenge</title>
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:title" content="Plumber Pipe - Pipe Master Challenge" />
+  <meta property="og:description" content="Rotate the pipes, connect the flow! Classic plumber puzzle game." />
+  <meta property="og:url" content="https://pipygames.com" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://pipygames.com/assets/images/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Plumber Pipe" />
+  <meta name="twitter:description" content="Classic plumber puzzle - connect the water flow!" />
+
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "./src/": "./src/",
+      "./config/": "./config/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game-canvas"></canvas>
+    <div id="ui-layer"></div>
+    <div id="domain-block" class="hidden">
+      <div class="db-box">
+        <h2>Redirecting...</h2>
+        <p>This game is only available on pipygames.com</p>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
